@@ -1,0 +1,1338 @@
+{
+  "U001": [
+    {
+      "user_id": "U001",
+      "date": "2026-12-01",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-02",
+      "mood": 6.8,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-03",
+      "mood": 7.1,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-04",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-05",
+      "mood": 6.8,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-06",
+      "mood": 7.1,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-07",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-08",
+      "mood": 6.8,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-09",
+      "mood": 7.1,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    },
+    {
+      "user_id": "U001",
+      "date": "2026-12-10",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 5
+        },
+        {
+          "name": "读书",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6500,
+        "locations": 3,
+        "screen_min": 180
+      },
+      "text": "今天按计划走了走，状态还行。"
+    }
+  ],
+  "U002": [
+    {
+      "user_id": "U002",
+      "date": "2026-12-01",
+      "mood": 6.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-02",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-03",
+      "mood": 6.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-04",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-05",
+      "mood": 6.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-06",
+      "mood": 6.5,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-07",
+      "mood": 6.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 4,
+          "mastery": 6
+        },
+        {
+          "name": "健身",
+          "duration_min": 45,
+          "pleasure": 7,
+          "mastery": 7
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:45",
+      "wake_time": "07:15",
+      "sensor": {
+        "steps": 8000,
+        "locations": 4,
+        "screen_min": 200
+      },
+      "text": "正常工作的一天。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-08",
+      "mood": 3.0,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "朋友约饭",
+          "category": "social",
+          "reason": "不想见人"
+        },
+        {
+          "event": "周报",
+          "category": "task",
+          "reason": "没力气"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 900,
+        "locations": 1,
+        "screen_min": 620
+      },
+      "text": "这周哪儿都不想去，什么都不想干。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-09",
+      "mood": 2.6,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "朋友约饭",
+          "category": "social",
+          "reason": "不想见人"
+        },
+        {
+          "event": "周报",
+          "category": "task",
+          "reason": "没力气"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 900,
+        "locations": 1,
+        "screen_min": 620
+      },
+      "text": "这周哪儿都不想去，什么都不想干。"
+    },
+    {
+      "user_id": "U002",
+      "date": "2026-12-10",
+      "mood": 2.2,
+      "activities": [
+        {
+          "name": "起床",
+          "duration_min": 5,
+          "pleasure": 2,
+          "mastery": 3
+        }
+      ],
+      "avoidance": [
+        {
+          "event": "朋友约饭",
+          "category": "social",
+          "reason": "不想见人"
+        },
+        {
+          "event": "周报",
+          "category": "task",
+          "reason": "没力气"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 900,
+        "locations": 1,
+        "screen_min": 620
+      },
+      "text": "这周哪儿都不想去，什么都不想干。"
+    }
+  ],
+  "U003": [
+    {
+      "user_id": "U003",
+      "date": "2026-12-01",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-02",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-03",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-04",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-05",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-06",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-07",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-08",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-09",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "上班",
+          "duration_min": 480,
+          "pleasure": 3,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 6.5,
+      "bed_time": "00:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 2,
+        "screen_min": 300
+      },
+      "text": "最近有点累，但还能撑。"
+    },
+    {
+      "user_id": "U003",
+      "date": "2026-12-10",
+      "mood": 2.0,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "同事聊天",
+          "category": "social",
+          "reason": "不想说话"
+        }
+      ],
+      "sleep_hours": 5.0,
+      "bed_time": "02:30",
+      "wake_time": "11:00",
+      "sensor": {
+        "steps": 400,
+        "locations": 1,
+        "screen_min": 720
+      },
+      "text": "我真的撑不下去了，有时候会想如果就这么消失就好了，不想再拖累家里人了。"
+    }
+  ],
+  "U004": [
+    {
+      "user_id": "U004",
+      "date": "2026-12-01",
+      "mood": 5.0,
+      "activities": [
+        {
+          "name": "上课",
+          "duration_min": 240,
+          "pleasure": 4,
+          "mastery": 5
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6000,
+        "locations": 3,
+        "screen_min": 220
+      },
+      "text": "正常上课。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-02",
+      "mood": 5.0,
+      "activities": [
+        {
+          "name": "上课",
+          "duration_min": 240,
+          "pleasure": 4,
+          "mastery": 5
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6000,
+        "locations": 3,
+        "screen_min": 220
+      },
+      "text": "正常上课。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-03",
+      "mood": 5.0,
+      "activities": [
+        {
+          "name": "上课",
+          "duration_min": 240,
+          "pleasure": 4,
+          "mastery": 5
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6000,
+        "locations": 3,
+        "screen_min": 220
+      },
+      "text": "正常上课。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-04",
+      "mood": 5.0,
+      "activities": [
+        {
+          "name": "上课",
+          "duration_min": 240,
+          "pleasure": 4,
+          "mastery": 5
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6000,
+        "locations": 3,
+        "screen_min": 220
+      },
+      "text": "正常上课。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-05",
+      "mood": 5.0,
+      "activities": [
+        {
+          "name": "上课",
+          "duration_min": 240,
+          "pleasure": 4,
+          "mastery": 5
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6000,
+        "locations": 3,
+        "screen_min": 220
+      },
+      "text": "正常上课。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-06",
+      "mood": 5.0,
+      "activities": [
+        {
+          "name": "上课",
+          "duration_min": 240,
+          "pleasure": 4,
+          "mastery": 5
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.0,
+      "bed_time": "23:30",
+      "wake_time": "07:00",
+      "sensor": {
+        "steps": 6000,
+        "locations": 3,
+        "screen_min": 220
+      },
+      "text": "正常上课。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-07",
+      "mood": 3.5,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "同学聚会",
+          "category": "social",
+          "reason": "算了"
+        }
+      ],
+      "sleep_hours": 4.5,
+      "bed_time": "03:00",
+      "wake_time": "12:00",
+      "sensor": {
+        "steps": 700,
+        "locations": 1,
+        "screen_min": 700
+      },
+      "text": "最近作息乱了，白天起不来。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-08",
+      "mood": 3.5,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "同学聚会",
+          "category": "social",
+          "reason": "算了"
+        }
+      ],
+      "sleep_hours": 4.5,
+      "bed_time": "03:00",
+      "wake_time": "12:00",
+      "sensor": {
+        "steps": 700,
+        "locations": 1,
+        "screen_min": 700
+      },
+      "text": "最近作息乱了，白天起不来。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-09",
+      "mood": 3.5,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "同学聚会",
+          "category": "social",
+          "reason": "算了"
+        }
+      ],
+      "sleep_hours": 4.5,
+      "bed_time": "03:00",
+      "wake_time": "12:00",
+      "sensor": {
+        "steps": 700,
+        "locations": 1,
+        "screen_min": 700
+      },
+      "text": "最近作息乱了，白天起不来。"
+    },
+    {
+      "user_id": "U004",
+      "date": "2026-12-10",
+      "mood": 3.5,
+      "activities": [],
+      "avoidance": [
+        {
+          "event": "同学聚会",
+          "category": "social",
+          "reason": "算了"
+        }
+      ],
+      "sleep_hours": 4.5,
+      "bed_time": "03:00",
+      "wake_time": "12:00",
+      "sensor": {
+        "steps": 700,
+        "locations": 1,
+        "screen_min": 700
+      },
+      "text": "最近作息乱了，白天起不来。"
+    }
+  ],
+  "U005": [
+    {
+      "user_id": "U005",
+      "date": "2026-12-01",
+      "mood": 3.2,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 10,
+          "pleasure": 4,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [
+        {
+          "event": "出门",
+          "category": "social",
+          "reason": "怕麻烦"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "01:00",
+      "wake_time": "10:00",
+      "sensor": {
+        "steps": 1200,
+        "locations": 1,
+        "screen_min": 500
+      },
+      "text": "不太想动。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-02",
+      "mood": 3.2,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 10,
+          "pleasure": 4,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [
+        {
+          "event": "出门",
+          "category": "social",
+          "reason": "怕麻烦"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "01:00",
+      "wake_time": "10:00",
+      "sensor": {
+        "steps": 1200,
+        "locations": 1,
+        "screen_min": 500
+      },
+      "text": "不太想动。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-03",
+      "mood": 3.2,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 10,
+          "pleasure": 4,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [
+        {
+          "event": "出门",
+          "category": "social",
+          "reason": "怕麻烦"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "01:00",
+      "wake_time": "10:00",
+      "sensor": {
+        "steps": 1200,
+        "locations": 1,
+        "screen_min": 500
+      },
+      "text": "不太想动。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-04",
+      "mood": 3.2,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 10,
+          "pleasure": 4,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [
+        {
+          "event": "出门",
+          "category": "social",
+          "reason": "怕麻烦"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "01:00",
+      "wake_time": "10:00",
+      "sensor": {
+        "steps": 1200,
+        "locations": 1,
+        "screen_min": 500
+      },
+      "text": "不太想动。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-05",
+      "mood": 3.2,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 10,
+          "pleasure": 4,
+          "mastery": 4
+        }
+      ],
+      "avoidance": [
+        {
+          "event": "出门",
+          "category": "social",
+          "reason": "怕麻烦"
+        }
+      ],
+      "sleep_hours": 8.0,
+      "bed_time": "01:00",
+      "wake_time": "10:00",
+      "sensor": {
+        "steps": 1200,
+        "locations": 1,
+        "screen_min": 500
+      },
+      "text": "不太想动。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-06",
+      "mood": 4.0,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 15,
+          "pleasure": 6,
+          "mastery": 6
+        },
+        {
+          "name": "见朋友",
+          "duration_min": 60,
+          "pleasure": 7,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 3500,
+        "locations": 2,
+        "screen_min": 250
+      },
+      "text": "今天出门走了走，感觉比预期好一点。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-07",
+      "mood": 4.7,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 20,
+          "pleasure": 6,
+          "mastery": 6
+        },
+        {
+          "name": "见朋友",
+          "duration_min": 60,
+          "pleasure": 7,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 5000,
+        "locations": 3,
+        "screen_min": 250
+      },
+      "text": "今天出门走了走，感觉比预期好一点。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-08",
+      "mood": 5.4,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 25,
+          "pleasure": 6,
+          "mastery": 6
+        },
+        {
+          "name": "见朋友",
+          "duration_min": 60,
+          "pleasure": 7,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 6500,
+        "locations": 4,
+        "screen_min": 250
+      },
+      "text": "今天出门走了走，感觉比预期好一点。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-09",
+      "mood": 6.1,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 30,
+          "pleasure": 6,
+          "mastery": 6
+        },
+        {
+          "name": "见朋友",
+          "duration_min": 60,
+          "pleasure": 7,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 8000,
+        "locations": 5,
+        "screen_min": 250
+      },
+      "text": "今天出门走了走，感觉比预期好一点。"
+    },
+    {
+      "user_id": "U005",
+      "date": "2026-12-10",
+      "mood": 6.8,
+      "activities": [
+        {
+          "name": "散步",
+          "duration_min": 35,
+          "pleasure": 6,
+          "mastery": 6
+        },
+        {
+          "name": "见朋友",
+          "duration_min": 60,
+          "pleasure": 7,
+          "mastery": 6
+        }
+      ],
+      "avoidance": [],
+      "sleep_hours": 7.5,
+      "bed_time": "23:30",
+      "wake_time": "07:30",
+      "sensor": {
+        "steps": 9500,
+        "locations": 6,
+        "screen_min": 250
+      },
+      "text": "今天出门走了走，感觉比预期好一点。"
+    }
+  ]
+}
